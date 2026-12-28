@@ -1,9 +1,12 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - CNAME
 
 website:
   title: "Sasha Harrison"
+  site-url: "https://sashaharrison.com"
   navbar:
     left:
       - href: index.qmd
