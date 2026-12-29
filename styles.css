@@ -1,1 +1,78 @@
 /* css styles */
+
+/* Writing and Media entries: click a row to open its details panel */
+details.entry {
+  margin: 0;
+}
+
+details.entry[open] {
+  padding-bottom: 1.5rem;
+}
+
+.entry > summary {
+  display: grid;
+  grid-template-columns: 1fr 1rem;
+  column-gap: 1rem;
+  padding: 0.65rem 0;
+  color: inherit;
+  line-height: 1.45;
+  cursor: pointer;
+  list-style: none;
+  transition: color 150ms ease;
+}
+
+.entry > summary::-webkit-details-marker {
+  display: none;
+}
+
+.entry > summary:hover,
+.entry > summary:focus-visible {
+  color: var(--bs-link-color);
+}
+
+.entry > summary:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: 3px;
+}
+
+.entry > summary span,
+.entry > summary small {
+  grid-column: 1;
+}
+
+.entry > summary small {
+  margin-top: 0.25rem;
+  color: #626261;
+  font-size: 0.9rem;
+}
+
+/* The + is two thin lines; opening the entry hides the vertical one, leaving a - */
+.entry > summary::before,
+.entry > summary::after {
+  content: "";
+  grid-area: 1 / 2;
+  place-self: center;
+  width: 0.8rem;
+  height: 1px;
+  background: currentColor;
+}
+
+.entry > summary::after {
+  transform: rotate(90deg);
+  transition: transform 150ms ease;
+}
+
+.entry[open] > summary::after {
+  transform: rotate(90deg) scaleX(0);
+}
+
+.entry-note {
+  margin-top: 0.35rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: 6px;
+  background: #f3f3f2;
+}
+
+.entry-note > :last-child {
+  margin-bottom: 0;
+}
