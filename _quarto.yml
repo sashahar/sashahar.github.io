@@ -7,11 +7,11 @@ project:
 website:
   title: "Sasha Harrison"
   site-url: "https://sashaharrison.com"
+  search: false
   navbar:
-    left:
-      - href: index.qmd
-        text: Blog
-      - about.qmd
+    right:
+      - href: writing-and-media.qmd
+        text: Writing and Media
 
 format:
   html:
