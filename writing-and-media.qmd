@@ -1,0 +1,33 @@
+---
+title: "Writing and Media"
+---
+
+<!-- To add an entry, copy a whole <details class="entry"> ... </details> block below -->
+
+<details class="entry">
+<summary>
+<span>Are you ready to shape the future of mobility with us?</span> <small>Wayve, YouTube, October 2025</small>
+</summary>
+
+::: {.entry-note}
+I was featured in this promotional video for Wayve AI, about the people behind its work on self-driving technology.
+
+[Watch the video](https://www.youtube.com/watch?v=3yoLxDkq-gE)
+:::
+
+</details>
+
+<details class="entry">
+<summary>
+<span>Natural Adversarial Objects</span> <small>NeurIPS Data-Centric AI Workshop, 2021</small>
+</summary>
+
+::: {.entry-note}
+A dataset of 7,934 unmodified, real-world images that cause state-of-the-art object detection models to misclassify with high confidence. I worked on this paper during my time at Scale AI.
+
+Felix Lau, Nishant Subramani, **Sasha Harrison**, Aerin Kim, Elliot Branson, Rosanne Liu
+
+[Read the paper](https://arxiv.org/pdf/2111.04204)
+:::
+
+</details>

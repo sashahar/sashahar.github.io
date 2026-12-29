@@ -1,3 +1,22 @@
+---
+about:
+  template: jolla
+  image: profile_photo.png
+  image-alt: "Sasha smiling in profile, in front of a blue and white tiled balustrade"
+  image-shape: round
+  image-width: 15em
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/sasha-harrison/
+    - icon: envelope
+      text: Email
+      href: mailto:sashaharrison1997@gmail.com
+    - icon: twitter
+      text: Twitter
+      href: https://x.com/sashahar12
+---
+
 Hey I'm Sasha.  I'm currently an ML Engineer at Wayve AI, where we're building platform agnostic self-driving technology.
 
 In my spare time, I like to cook, host, and do pottery.  
